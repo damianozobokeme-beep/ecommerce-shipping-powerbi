@@ -21,15 +21,15 @@ product characteristics, and customer activity.
 
 ### Shipping Factors
 
-![Shipping Factors dashboard](Screenshot%202026-11-27%20213023.webp)
+![Shipping Factors dashboard](Screenshot%202026-11-27%20213023.png)
 
 ### Customer Behaviour and Delivery Outcomes
 
-![Customer Behaviour and Delivery Outcomes dashboard](Screenshot%202026-11-27%20213039.webp)
+![Customer Behaviour and Delivery Outcomes dashboard](Screenshot%202026-11-27%20213039.png)
 
 ### High-Risk Shipping Segments
 
-![High-Risk Shipping Segments dashboard](Screenshot%202026-11-27%20213055.webp)
+![High-Risk Shipping Segments dashboard](Screenshot%202026-11-27%20213055.png)
 
 ## How I built it
 

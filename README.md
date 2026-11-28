@@ -79,6 +79,18 @@ A three-page Power BI dashboard analyzing **10,999 e-commerce shipments**. The r
 
 The late delivery rate is the number of late deliveries divided by the total number of shipments in the current selection.
 
+
+## Download and Open the Power BI Template
+
+[Download the Power BI template](./Ecommerce_Shipping_Dashboard.pbit?raw=true)
+
+The template includes the report pages, DAX measures, and Power Query transformations. The source data is required to populate the visuals.
+
+1. Download the source CSV from the Kaggle dataset linked below and extract it if it comes in a ZIP file.
+2. Open `Ecommerce_Shipping_Dashboard.pbit` in Power BI Desktop.
+3. At the `ShippingCsvPath` prompt, replace any prefilled value with the full path to your local CSV file, without quotation marks.
+4. Click **Load**. With all filters cleared, the dashboard should show **10,999 shipments** when loaded with the same dataset version.
+
 ## Data Source and Project Credit
 
 The project brief cites [Ecommerce Shipping Analysis SQL + Power BI by Safae Ahb](https://www.kaggle.com/datasets/safaeahb/ecommerce-shipping-sql-power-bi).

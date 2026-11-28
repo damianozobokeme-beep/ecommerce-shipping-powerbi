@@ -62,4 +62,4 @@ The late delivery rate is the number of late deliveries divided by total shipmen
 
 Dataset cited in the project brief: [Ecommerce Shipping Analysis SQL + Power BI by Safae Ahb](https://www.kaggle.com/datasets/safaeahb/ecommerce-shipping-sql-power-bi).
 
-Originally completed as a team project for **DATA 460 — Business Intelligence Reporting** at SAIT. This portfolio entry showcases my Power BI dashboard and analysis skills.
+Originally completed as a project for **DATA 460 — Business Intelligence Reporting** at SAIT. This portfolio entry showcases my Power BI dashboard and analysis skills.
